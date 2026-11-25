@@ -4,12 +4,18 @@ Source: https://github.com/df7cb/pg_dirtyread
 
 Files: *
 Copyright:
- Copyright (c) 1996-2017, PostgreSQL Global Development Group
+ Copyright (c) 1996-2024, PostgreSQL Global Development Group
  Copyright (c) 2012, OmniTI Computer Consulting, Inc.
  Portions Copyright (c) 1994, The Regents of the University of California
-License: BSD-like
  All rights reserved.
- .
+License: BSD-3-Clause
+
+Files: debian/*
+Copyright:
+ 2026 Christoph Berg <myon@debian.org>
+License: BSD-3-Clause
+
+License: BSD-3-Clause
  Redistribution and use in source and binary forms, with or without
  modification, are permitted provided that the following conditions are
  met:

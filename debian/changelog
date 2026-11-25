@@ -1,3 +1,10 @@
+pg-dirtyread (2.8-2) unstable; urgency=medium
+
+  * Upload for PostgreSQL 19.
+  * Copyright overhaul.
+
+ -- Christoph Berg <myon@debian.org>  Wed, 25 Nov 2026 12:01:13 +0100
+
 pg-dirtyread (2.8-1) unstable; urgency=medium
 
   * Support PostgreSQL 19: default toast compression is lz4 now.
